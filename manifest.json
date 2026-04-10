@@ -1,0 +1,15 @@
+{
+  "id": "5a19df0f-4ecd-44a3-a886-39e1cbed4078",
+  "version": "1.0.0",
+  "platform": "all",
+  "arch": "all",
+  "name": "Color Picker",
+  "logo": "/logo.png",
+  "keywords": ["color", "picker", "eyedropper", "palette", "clipboard"],
+  "devTools": false,
+  "main": {
+    "url": "index.html",
+    "width": 420,
+    "height": 560
+  }
+}
